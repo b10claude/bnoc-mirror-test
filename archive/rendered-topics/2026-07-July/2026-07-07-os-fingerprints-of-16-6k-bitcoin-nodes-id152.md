@@ -82,3 +82,22 @@ A single one is identified as Solaris.
 
 -------------------------
 
+danielabrozzoni | 2026-11-30 10:32:33 UTC | #5
+
+Nice work Vinicius! I double checked in your scan results and my Linux test node is correctly identified :smile:
+
+I am currently working on gathering some data on nodes running on multiple networks using getaddr fingerprinting, and your work very useful for me.
+
+[quote="b10c, post:4, topic:152"]
+Maybe @danielabrozzoni can help with data from https://delvingbitcoin.org/t/fingerprinting-nodes-via-addr-requests/1786 .
+[/quote]
+
+
+I will post here once I have data on this! (Thanks for the tag, I would have missed this otherwise :smile:)
+
+The thing about getaddr fingerprinting is that sometimes you're sure two nodes are the same, sometimes you're sure two nodes are not the same, and often you're undecided! So having this scans can help me gather some more information and create more accurate statistics. At the same time, in the cases I'm sure two nodes are the same, I can double check that your scan also correctly identifies them as having the same OS.
+
+Thanks for publishing your results as csv, it is very useful to me not to have to run the scan by myself, but simply pull from your github.
+
+-------------------------
+
