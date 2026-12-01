@@ -13,8 +13,8 @@
   "reply_to_post_number": 11,
   "quote_count": 0,
   "incoming_link_count": 0,
-  "reads": 9,
-  "readers_count": 8,
+  "reads": 12,
+  "readers_count": 11,
   "score": 1.8,
   "yours": false,
   "topic_id": 204,
@@ -45,7 +45,12 @@
   },
   "bookmarked": false,
   "raw": "Sorry Antoine, I only saw your question now.\n\nIt doesn't estimate either. It only measures when each pool's new job arrives at my node. Peer Lab keeps a stratum connection open to each pool, just listening, no hashing. The first mining.notify with a new prevhash is t=0 and every other pool is timed against that.\n\n\nSo \"+40 ms\" means that pool's job reached me 40 ms after the fastest one. That covers the block getting to their node, building the new job and the path from their server to me. \n\nWhat I use it for: my own solo pool runs on the same box, so I can see how fast it switches to a new block compared to the public pools.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -60,9 +65,15 @@
   "excerpt": "Sorry Antoine, I only saw your question now. \nIt doesn\u2019t estimate either. It only measures when each pool\u2019s new job arrives at my node. Peer Lab keeps a stratum connection open to each pool, just listening, no hashing. The first mining.notify with a new prevhash is t=0 and every other pool is timed &hellip;",
   "truncated": true,
   "post_url": "/t/peer-map-a-closer-look-at-your-nodes-peers/204/12",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

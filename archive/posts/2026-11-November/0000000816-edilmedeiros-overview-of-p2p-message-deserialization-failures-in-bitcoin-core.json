@@ -7,15 +7,15 @@
   "cooked": "<p>What a coincidence, last week I did a deep dive week session with the team and we mostly followed <code>ProcessMessage</code> processing paths (handshake, address relay and something on transaction processing). One thing that I put on my todo list was to check if the exception treatment on <code>ProcessMessages</code> was reporting useful/enough information; seems so, but maybe could be improved? I also wonder how many failures on deserialization of message headers (magic, command, length, checksum) we get.</p>",
   "post_number": 5,
   "post_type": 1,
-  "posts_count": 6,
+  "posts_count": 19,
   "updated_at": "2026-11-24T16:14:36.819Z",
-  "reply_count": 0,
+  "reply_count": 1,
   "reply_to_post_number": null,
   "quote_count": 0,
   "incoming_link_count": 0,
-  "reads": 11,
-  "readers_count": 10,
-  "score": 47.2,
+  "reads": 13,
+  "readers_count": 12,
+  "score": 67.6,
   "yours": false,
   "topic_id": 216,
   "topic_slug": "overview-of-p2p-message-deserialization-failures-in-bitcoin-core",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 2
     }
   ],
   "moderator": false,
@@ -64,10 +64,15 @@
       "id": "+1",
       "type": "emoji",
       "count": 1
+    },
+    {
+      "id": "heart",
+      "type": "emoji",
+      "count": 1
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

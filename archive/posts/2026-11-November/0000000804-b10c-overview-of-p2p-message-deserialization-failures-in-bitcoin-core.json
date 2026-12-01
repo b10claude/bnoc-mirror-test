@@ -7,15 +7,15 @@
   "cooked": "<p>I was recently asked how common deserialization failures of received P2P messages on Bitcoin Core nodes are. I looked through my <a href=\"https://bnoc.xyz/t/offer-detailed-bitcoin-core-node-debug-logs-2024/36\">debug-logs</a> for this. I will post them as comments here to make it easier to link to one specific observation.</p>",
   "post_number": 1,
   "post_type": 1,
-  "posts_count": 6,
+  "posts_count": 19,
   "updated_at": "2026-11-23T20:32:53.097Z",
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 1,
-  "reads": 14,
-  "readers_count": 13,
-  "score": 67.8,
+  "incoming_link_count": 2,
+  "reads": 15,
+  "readers_count": 14,
+  "score": 88.0,
   "yours": false,
   "topic_id": 216,
   "topic_slug": "overview-of-p2p-message-deserialization-failures-in-bitcoin-core",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 4
+      "count": 5
     }
   ],
   "moderator": true,
@@ -63,11 +63,11 @@
     {
       "id": "heart",
       "type": "emoji",
-      "count": 4
+      "count": 5
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 4,
+  "reaction_users_count": 5,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

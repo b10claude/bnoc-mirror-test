@@ -101,3 +101,29 @@ Thanks for publishing your results as csv, it is very useful to me not to have t
 
 -------------------------
 
+ViniciusCestarii | 2026-12-01 18:52:29 UTC | #6
+
+Thanks b10c and Daniela!
+
+[quote="b10c, post:4, topic:152"]
+I had another look at https://viniciuscestarii.github.io/bitcoin-node-os-fingerprint/ . Happy to see that you’ve been updating it!
+
+[/quote]
+
+I have setup a cron job that every first day of each month runs the scanner and pushes data to the repo and I have been checking each scan so I plan to keep this running for a long time!
+
+[quote="danielabrozzoni, post:5, topic:152"]
+The thing about getaddr fingerprinting is that sometimes you’re sure two nodes are the same, sometimes you’re sure two nodes are not the same, and often you’re undecided! So having this scans can help me gather some more information and create more accurate statistics. At the same time, in the cases I’m sure two nodes are the same, I can double check that your scan also correctly identifies them as having the same OS.
+
+[/quote]
+
+Pretty interesting use case Daniela! I am now also publishing enrich-scans that also contains AS and user_agent for an IP, which could also be useful to determine if two nodes are the same or not.
+
+I want to note that nmap scans IPv6 differently from IPv4 and is more [conservative](https://nmap.org/book/osdetect-guess.html#osdetect-guess-ipv6) yielding more uknown os results. I plan to document this and maybe build a custom nmap that is less conservative for IPv6 and tries to yield best effort guesses anyway while keeping the filter of less 70% accuracy guesses.
+
+The data are kinda unstable between scans because I have been learning a lot and fixing some points. I always document changes on [CHANGELOG.md](https://github.com/ViniciusCestarii/bitcoin-node-os-fingerprint/blob/master/CHANGELOG.md).
+
+I also made a new interface for visualizing OS guesses by AS: https://viniciuscestarii.github.io/bitcoin-node-os-fingerprint/as-map.html?scan=scan-2026-12-01 and OS guesses by https://viniciuscestarii.github.io/bitcoin-node-os-fingerprint/versions.html?scan=scan-2026-12-01. I plan to analyse it and cook a new bnoc post with results.
+
+-------------------------
+

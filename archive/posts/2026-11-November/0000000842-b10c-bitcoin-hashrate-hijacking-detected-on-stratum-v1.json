@@ -13,8 +13,8 @@
   "reply_to_post_number": null,
   "quote_count": 0,
   "incoming_link_count": 2,
-  "reads": 9,
-  "readers_count": 8,
+  "reads": 12,
+  "readers_count": 11,
   "score": 6.4,
   "yours": false,
   "topic_id": 225,
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "I found this to be a good observation from Braiins:\n\n> In November, an attacker rerouted internet traffic to redirect bitcoin miners on unencrypted Stratum V1 connections to an imposter pool. In November, an attacker rerouted internet traffic to redirect bitcoin miners on unencrypted Stratum V1 connections to an imposter pool. \n\nhttps://braiins.com/blog/bitcoin-hashrate-hijacking-unencrypted-stratum-v1",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": true,
   "admin": false,
   "staff": true,
@@ -54,9 +59,15 @@
   "excerpt": "I found this to be a good observation from Braiins: \n\nIn November, an attacker rerouted internet traffic to redirect bitcoin miners on unencrypted Stratum V1 connections to an imposter pool. In November, an attacker rerouted internet traffic to redirect bitcoin miners on unencrypted Stratum V1 conne&hellip;",
   "truncated": true,
   "post_url": "/t/bitcoin-hashrate-hijacking-detected-on-stratum-v1/225/1",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

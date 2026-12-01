@@ -13,13 +13,13 @@
   ],
   "tags_descriptions": {},
   "created_at": "2026-11-23T20:32:53.013Z",
-  "last_posted_at": "2026-11-24T18:34:55.191Z",
-  "posts_count": 6,
-  "reply_count": 0,
-  "like_count": 6,
-  "views": 56,
-  "participant_count": 2,
-  "word_count": 1206,
+  "last_posted_at": "2026-12-01T16:56:26.627Z",
+  "posts_count": 19,
+  "reply_count": 4,
+  "like_count": 16,
+  "views": 109,
+  "participant_count": 3,
+  "word_count": 6168,
   "archetype": "regular",
   "visible": true,
   "closed": false,
@@ -39,10 +39,10 @@
       "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png"
     },
     "last_poster": {
-      "id": 2,
-      "username": "b10c",
-      "name": "b10c",
-      "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png"
+      "id": 10,
+      "username": "sipa",
+      "name": "Pieter Wuille",
+      "avatar_template": "/user_avatar/bnoc.xyz/sipa/{size}/37_2.png"
     },
     "participants": [
       {
@@ -50,13 +50,20 @@
         "username": "b10c",
         "name": "b10c",
         "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png",
-        "post_count": 5
+        "post_count": 16
       },
       {
         "id": 23,
         "username": "edilmedeiros",
         "name": "Edil Medeiros",
         "avatar_template": "/user_avatar/bnoc.xyz/edilmedeiros/{size}/82_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 10,
+        "username": "sipa",
+        "name": "Pieter Wuille",
+        "avatar_template": "/user_avatar/bnoc.xyz/sipa/{size}/37_2.png",
         "post_count": 1
       }
     ]
