@@ -481,3 +481,23 @@ However, I don't think that weighs up against the "don't break userspace" philos
 
 -------------------------
 
+edilmedeiros | 2026-12-02 23:57:05 UTC | #20
+
+[quote="sipa, post:19, topic:216"]
+I’d like for us to be able to take a principled stance and treat deserialization failure as a disconnectable offense.
+
+[/quote]
+
+Not opposing, I feel that deserialization errors are an indication of faulty or misbehaving peers, which are probably best to disconnect, but doesn't that contradict what you just said before, that messages that fail to deserialize are not inherently harmful?
+
+[quote="sipa, post:19, topic:216"]
+treat certain invalid transactions as deserialization-invalid rather than protocol-invalid, and thus result in ignoring the message rather than disconnecting. That seems like a weird direction, but it’s a logical consequence of how the code works now.
+
+[/quote]
+
+Thus it makes sense to be more aggressive with disconnecting. I have to think about this a bit more, such a change touches on what someone would define as consensus (serialization being a syntactic aspect of it).
+
+Took a look at the PR, planning to help reviewing there, but it reminds me of the discussions of address relay others are engaging. If the node disconnects a peer because of a serialization exception, would probably be good to somehow consider that in the `IsTerrible` logic to also increase the chances of evicting it from the address manager, in a followup. Reading the reports in this thread makes me feel that deserialization errors are somewhat strongly related to crawlers and other clients that don't serve blocks and transactions as much (still want to test this thesis).
+
+-------------------------
+

@@ -87,3 +87,49 @@ I have opened a PR on BTCPay too, covers the non-Bitcoin nodes configurations to
 
 -------------------------
 
+stratospher | 2026-12-02 01:36:02 UTC | #7
+
+maybe we should improve the documentation around these options. I've been wanting to compile a list on "how not to write bitcoin.conf".
+
+there seems to be some not-obvious-to-users interactions in our codebase when certain bitcoin.conf flags are set and what self advertisements are sent out.
+
+in addition to what is specified in the help text - the port specified using options like `-port` and `-bind` are also used when sending out our ip address so that peers can find us (self advertisement) unless `-externalip` with port is explicitly specified.
+
+a listening node* (`listen=1` which is by default) wants peers to connect to it and so sends self advertisements (it's own ip address) in the p2p network so that other nodes hear about it and try to connect to it. during IBD/block relay connections we don't send out our IP address but in other scenarios we try to send out our IP address.
+
+when it's time to send out our IP address, we need to decide which IP address to send. this can come from:
+- `-externalip` where we specify the exact IP address and port.
+- onion/I2P address which bitcoind knows
+-  node trying to figure out what IP address to use for self advertisement since`-discover=1` by default. the naming is confusing because the option actually means whether the node can "discover" it's own public IP address by itself! the discovered address can be from its:
+    - own network interface by asking the OS
+    - `-bind`
+    - router via a NAT-PMP/PCP port mapping
+    - via its peers who each tell the node "this is the IP I see you as"
+
+so setting `discover=0` actually means the node would still try to send out it's own ip address (what it was told via` -externalip` or onion/i2p address which bitcoind knows) but it's not going to try to "discover" it by itself. If it doesn't have anything, it advertises nothing.
+
+so I think for all practical purposes - this would work for the docker container use case discussed above since I don't expect  network interface, bind, router to report correct IP address.
+
+if they want inbound connections they would need to use `-externalip` with correct public port.
+
+*here listening node means any node unless they set `-listen=0`. they could be reachable or even unreachable. bitcoind doesn't know.
+
+-------------------------
+
+b10c | 2026-12-03 02:18:10 UTC | #8
+
+I also found out about 9333 and 28333 today:
+
+For port 9333:
+- Umbrel's Knots app listens on 9333 so it can run next to the Bitcoin Core app on 8333.
+- Of the 204 reachable port 9333 nodes, 148 have a Knots user agent. The rest are mostly Bitcoin Core.
+- The addresses are 98 % IPv4 and almost all unreachable.
+- 43 % of the IPs also appear on 8333, which fits people running Core and Knots side by side or switching from one to the other.
+
+For port 28333:
+- I only see two reachable nodes on this port.
+- 41 % of the IPs are also seen on 8333. I did not check if they are reachable.
+- 28333 is also the ZMQ port in Core's example configs and Docker images. Not sure if that's related.
+
+-------------------------
+

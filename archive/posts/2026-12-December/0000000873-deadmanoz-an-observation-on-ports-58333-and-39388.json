@@ -7,15 +7,15 @@
   "cooked": "<p>I\u2019ve also been looking at this (and addrman generally) on the side in the last few weeks and have been writing a post about it, should get around to finishing it now <img src=\"https://bnoc.xyz/images/emoji/twitter/face_with_tongue.png?v=15\" title=\":face_with_tongue:\" class=\"emoji\" alt=\":face_with_tongue:\" loading=\"lazy\" width=\"20\" height=\"20\"></p>\n<p>I have opened a PR on BTCPay too, covers the non-Bitcoin nodes configurations too: <a href=\"https://github.com/btcpayserver/btcpayserver-docker/pull/1278\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Disable P2P self-discovery on unexposed internal coin ports by deadmanoz \u00b7 Pull Request #1278 \u00b7 btcpayserver/btcpayserver-docker \u00b7 GitHub</a></p>",
   "post_number": 6,
   "post_type": 1,
-  "posts_count": 6,
+  "posts_count": 8,
   "updated_at": "2026-12-01T03:08:52.858Z",
-  "reply_count": 0,
+  "reply_count": 1,
   "reply_to_post_number": null,
   "quote_count": 0,
   "incoming_link_count": 0,
-  "reads": 12,
-  "readers_count": 11,
-  "score": 62.4,
+  "reads": 14,
+  "readers_count": 13,
+  "score": 97.8,
   "yours": false,
   "topic_id": 229,
   "topic_slug": "an-observation-on-ports-58333-and-39388",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 2
+      "count": 4
     }
   ],
   "moderator": false,
@@ -63,16 +63,16 @@
     {
       "id": "+1",
       "type": "emoji",
-      "count": 1
+      "count": 2
     },
     {
       "id": "heart",
       "type": "emoji",
-      "count": 1
+      "count": 2
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 2,
+  "reaction_users_count": 4,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

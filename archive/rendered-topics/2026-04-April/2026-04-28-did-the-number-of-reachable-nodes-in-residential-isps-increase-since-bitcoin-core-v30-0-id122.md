@@ -223,3 +223,9 @@ Maybe the number of non-reachable nodes online at a given time is smaller than v
 
 -------------------------
 
+Antoine | 2026-12-02 14:48:30 UTC | #11
+
+If you get the chance of running this again (no rush), i would be curious to see what these numbers look like now.
+
+-------------------------
+

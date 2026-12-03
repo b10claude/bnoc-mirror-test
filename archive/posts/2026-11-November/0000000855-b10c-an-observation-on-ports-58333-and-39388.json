@@ -7,15 +7,15 @@
   "cooked": "<aside class=\"quote no-group\" data-username=\"b10c\" data-post=\"3\" data-topic=\"229\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://bnoc.xyz/user_avatar/bnoc.xyz/b10c/48/4_2.png\" class=\"avatar\"> b10c:</div>\n<blockquote>\n<p>If they are listening, I assume they might be able to accept inbound connections on 8333 (as that\u2019s the port the 58333 port is mapped to).</p>\n</blockquote>\n</aside>\n<p>There seem to be about 1500 IPs where the 8333 port is gossiped and reachable, when I also have an 58333 (unreachable) port for the IP.</p>",
   "post_number": 4,
   "post_type": 1,
-  "posts_count": 6,
+  "posts_count": 8,
   "updated_at": "2026-11-30T19:28:30.798Z",
   "reply_count": 0,
   "reply_to_post_number": 3,
   "quote_count": 1,
   "incoming_link_count": 0,
-  "reads": 14,
-  "readers_count": 13,
-  "score": 2.8,
+  "reads": 16,
+  "readers_count": 15,
+  "score": 18.2,
   "yours": false,
   "topic_id": 229,
   "topic_slug": "an-observation-on-ports-58333-and-39388",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "[quote=\"b10c, post:3, topic:229\"]\nIf they are listening, I assume they might be able to accept inbound connections on 8333 (as that\u2019s the port the 58333 port is mapped to).\n[/quote]\n\nThere seem to be about 1500 IPs where the 8333 port is gossiped and reachable, when I also have an 58333 (unreachable) port for the IP.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": true,
   "admin": false,
   "staff": true,
@@ -54,9 +59,15 @@
   "excerpt": "There seem to be about 1500 IPs where the 8333 port is gossiped and reachable, when I also have an 58333 (unreachable) port for the IP.",
   "truncated": true,
   "post_url": "/t/an-observation-on-ports-58333-and-39388/229/4",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "heart",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

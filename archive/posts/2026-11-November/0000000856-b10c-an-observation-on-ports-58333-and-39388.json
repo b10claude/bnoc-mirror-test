@@ -7,15 +7,15 @@
   "cooked": "<p>Opened <a href=\"https://github.com/Start9Labs/bitcoin-core-startos/issues/417\" class=\"inline-onebox\">StartOS `bitcoind` with port 58333 \u00b7 Issue #417 \u00b7 Start9Labs/bitcoin-core-startos \u00b7 GitHub</a></p>",
   "post_number": 5,
   "post_type": 1,
-  "posts_count": 6,
+  "posts_count": 8,
   "updated_at": "2026-11-30T19:46:08.410Z",
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
   "incoming_link_count": 0,
-  "reads": 13,
-  "readers_count": 12,
-  "score": 17.6,
+  "reads": 15,
+  "readers_count": 14,
+  "score": 48.0,
   "yours": false,
   "topic_id": 229,
   "topic_slug": "an-observation-on-ports-58333-and-39388",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 3
     }
   ],
   "moderator": true,
@@ -63,11 +63,16 @@
     {
       "id": "heart",
       "type": "emoji",
+      "count": 2
+    },
+    {
+      "id": "+1",
+      "type": "emoji",
       "count": 1
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 3,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,
