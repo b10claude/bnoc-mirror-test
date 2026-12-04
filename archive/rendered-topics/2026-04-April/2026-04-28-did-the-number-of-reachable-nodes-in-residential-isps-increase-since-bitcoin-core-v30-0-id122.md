@@ -229,3 +229,13 @@ If you get the chance of running this again (no rush), i would be curious to see
 
 -------------------------
 
+b10c | 2026-12-04 02:31:32 UTC | #12
+
+Agree on re-running this.
+
+Sadly the bitnodes-io project stopped and we don't have direct data for comparison against the same source. 
+
+One thing I learned and did not know initially is that for some ISPs with home-nodes, the IPs rotate every 24h (as detailed in https://bnoc.xyz/t/a-new-unreachable-ip-address-every-day-bitcoin-home-nodes-on-isps-that-rotate-ips/233). This means, even if we successfully use `natpmp` and announce our IP, it might have rotated by the time we receive the first (non-spynode) inbound connection. Luckily it's not too many ISPs that rotate world wide, but quite a few in Europe do.
+
+-------------------------
+

@@ -13,9 +13,9 @@
   "reply_to_post_number": 6,
   "quote_count": 0,
   "incoming_link_count": 0,
-  "reads": 1,
-  "readers_count": 0,
-  "score": 0.2,
+  "reads": 8,
+  "readers_count": 7,
+  "score": 31.6,
   "yours": false,
   "topic_id": 229,
   "topic_slug": "an-observation-on-ports-58333-and-39388",
@@ -45,7 +45,12 @@
   },
   "bookmarked": false,
   "raw": "I also found out about 9333 and 28333 today:\n\nFor port 9333:\n- Umbrel's Knots app listens on 9333 so it can run next to the Bitcoin Core app on 8333.\n- Of the 204 reachable port 9333 nodes, 148 have a Knots user agent. The rest are mostly Bitcoin Core.\n- The addresses are 98 % IPv4 and almost all unreachable.\n- 43 % of the IPs also appear on 8333, which fits people running Core and Knots side by side or switching from one to the other.\n\nFor port 28333:\n- I only see two reachable nodes on this port.\n- 41 % of the IPs are also seen on 8333. I did not check if they are reachable.\n- 28333 is also the ZMQ port in Core's example configs and Docker images. Not sure if that's related.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 2
+    }
+  ],
   "moderator": true,
   "admin": false,
   "staff": true,
@@ -60,9 +65,20 @@
   "excerpt": "I also found out about 9333 and 28333 today: \nFor port 9333: \n\nUmbrel\u2019s Knots app listens on 9333 so it can run next to the Bitcoin Core app on 8333.\nOf the 204 reachable port 9333 nodes, 148 have a Knots user agent. The rest are mostly Bitcoin Core.\nThe addresses are 98 % IPv4 and almost all unreac&hellip;",
   "truncated": true,
   "post_url": "/t/an-observation-on-ports-58333-and-39388/229/8",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    },
+    {
+      "id": "heart",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,
