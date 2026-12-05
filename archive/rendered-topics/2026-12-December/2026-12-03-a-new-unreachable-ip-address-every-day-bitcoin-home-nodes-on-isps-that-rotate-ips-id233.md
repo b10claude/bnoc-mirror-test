@@ -1,6 +1,6 @@
 # A new unreachable IP address every day: Bitcoin home-nodes on ISPs that rotate IPs
 
-b10c | 2026-12-04 01:33:29 UTC | #1
+b10c | 2026-12-04 17:03:34 UTC | #1
 
 **tl;dr:** Home-nodes at ISPs that rotate IPs (often every 24h) self-announce a new, usually unreachable address after every rotation. The cost is small: about 8% of a node's IPv4 connection attempts go to these ISPs, and more than 90% of the unreachable addresses in gossip come from ISPs that don't rotate. The general fix would be that a node only self-announces once a peer has checked that it's reachable, so that Bitcoin Core doesn't gossip unreachable addresses in the happy path.
 
@@ -16,7 +16,7 @@ This is made worse by the fact that **some ISPs rotate home IPs frequently** (e.
 
 ## Which ISPs rotate home-node IPs and how often?
 
-There seem to be at least 36 ISPs (with a meaningful number of Bitcoin home-nodes) that rotate IPs every 24 hours. 20 of these are German ISPs and there's even a word and Wikipedia article for it (see [Zwangstrennung](https://de.wikipedia.org/wiki/Zwangstrennung)). Germany has, along with the US (where frequently rotating IPs is a lot less common) the most home-nodes. Next to Germany, there other ISPs in Europe where this happens.
+There seem to be at least 34 ISPs (with a meaningful number of Bitcoin home-nodes) that rotate IPs every 24 hours. 20 of these are German ISPs and there's even a word and Wikipedia article for it (see [Zwangstrennung](https://de.wikipedia.org/wiki/Zwangstrennung)). Germany has, along with the US (where frequently rotating IPs is a lot less common) the most home-nodes. Next to Germany, there other ISPs in Europe where this happens.
 
 In Germany, the ISPs are primarily O2 (nearly 100% rotate daily), 1&1 (about 90% of IPs rotate daily), and Deutsche Telekom (about 25% rotate daily). Outside of Germany, the 24 hour rotation applies to nearly all lines of Odido (NL), Hrvatski Telekom (HR), BSNL (IN), Telecom Algeria (DZ), and China Mobile Liaoning (CN). Other ISPs use different intervals for rotation. This ranges from 4 hours (Wind Tre) to 8 days (Telefonica Brasil). Many other ISPs do not rotate IPs at all.
 
@@ -48,7 +48,6 @@ In Germany, the ISPs are primarily O2 (nearly 100% rotate daily), 1&1 (about 90%
 
 The following comments contain:
 
-- [Which ISPs rotate home-node IPs and how often?](#p-885-which-isps-rotate-home-node-ips-and-how-often-1)
 - [Where we can spot rotations](https://bnoc.xyz/t/233/2)
 - [At what time of day do the rotations happen?](https://bnoc.xyz/t/233/3)
 - [What is the effect on the network?](https://bnoc.xyz/t/233/4)
@@ -142,15 +141,21 @@ b10c | 2026-12-04 00:58:31 UTC | #6
 
 -------------------------
 
-b10c | 2026-12-04 01:24:39 UTC | #7
+b10c | 2026-12-04 17:11:40 UTC | #7
 
 ## Potential fixes
 
 Ideally, we would not gossip unreachable IP addresses at all no matter how ISPs behave. While an attacker might still spam unreachable addresses, at least the Bitcoin Core software does not produce them anymore in the non-attack, happy path.
 
-A naive option could be to default to `listen=0`. I fear that would cause a lot of cloud-hosted nodes to become unreachable too, degrading the inbound capacity on the network even more. Telling home-node operators to run with `listen=0` might also not be reasonable. They might want to receive inbound connections on Tor, but not IPv4.
+A naive option could be to default to `listen=0`. I fear that would cause a lot of cloud-hosted nodes to become unreachable too, degrading the inbound capacity on the network even more. Telling home-node operators to run with `listen=0` might also not be reasonable. They might want to receive inbound connections on Tor, but not IPv4. Using `discover=0` might help.
 
-Alternatively, a node could wait with the first self-announcement until it gets an inbound connection. However, since nobody knows about it before it announces itself, it can't get an inbound connection. There could be a new protocol message `reachable` or feature-message instead of a self-announcement which a node sends to outbound peers on startup and after loosing it's (inbound) connections. In it, it would ask the other side of the connection to open a short-lived outbound connect to the address it thinks it is (the address we'd self-announce). If this does not happen, the home-node keeps trying (potentially with a back-off). It only needs one honest peer for the node to learn about it being reachable. Then it can announce it's address to the network.
+Alternatively, a node could wait with the first self-announcement until it gets an inbound connection. However, since nobody knows about it before it announces itself, it can't get an inbound connection. There could be a new protocol message `reachable` or feature-message instead of a self-announcement which a node sends to outbound peers on startup and after loosing it's (inbound) connections. In it, it would ask the other side of the connection to open a short-lived outbound connect to the address it thinks it is (the address we'd self-announce) [^1]. If this does not happen, the home-node keeps trying (potentially with a back-off). It only needs one honest peer for the node to learn about it being reachable. Then it can announce it's address to the network.
+
+This does not help with nodes that are reachable for a short period of time, but then rotate their IP.
+
+There exists prior work on this called https://sumanjeet.duckdns.org/docs/autonat/ 
+
+[^1]: The peer also needs to check that this is the address it sees the sender under. We only want to connect to the address where the request is coming from. Otherwise, someone could use this to have a node connect to someone else.
 
 -------------------------
 

@@ -13,9 +13,9 @@
   "reply_to_post_number": null,
   "quote_count": 1,
   "incoming_link_count": 0,
-  "reads": 6,
-  "readers_count": 5,
-  "score": 1.2,
+  "reads": 10,
+  "readers_count": 9,
+  "score": 17.0,
   "yours": false,
   "topic_id": 232,
   "topic_slug": "bitcoin-nodes-os-by-as-and-node-version",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "[quote=\"ViniciusCestarii, post:1, topic:232\"]\nIf you run a node on IPv4 or IPv6, I\u2019d love to hear whether the scanner got it right. You can search for your IP [here](https://viniciuscestarii.github.io/bitcoin-node-os-fingerprint/). There\u2019s no need to share your IP just say whether it was right.\n\n[/quote]\n\nYou got mine right! Both hosting service and OS. In IPv4, the \"Accuracy\" decreased since your initial scans, I wonder why... (but always +90%). But in IPv6, since some months ago mine became `Unknown`, I suppose you did some changes to your scanner guesses (?).\n\n(I ommited some infos to avoid doxxing myself, but feel free to message me about it)",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "You got mine right! Both hosting service and OS. In IPv4, the \u201cAccuracy\u201d decreased since your initial scans, I wonder why\u2026 (but always +90%). But in IPv6, since some months ago mine became Unknown, I suppose you did some changes to your scanner guesses (?). \n(I ommited some infos to avoid doxxing m&hellip;",
   "truncated": true,
   "post_url": "/t/bitcoin-nodes-os-by-as-and-node-version/232/2",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "heart",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

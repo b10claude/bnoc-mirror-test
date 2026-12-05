@@ -13,9 +13,9 @@
   "reply_to_post_number": null,
   "quote_count": 1,
   "incoming_link_count": 0,
-  "reads": 1,
-  "readers_count": 0,
-  "score": 0.2,
+  "reads": 9,
+  "readers_count": 8,
+  "score": 16.8,
   "yours": false,
   "topic_id": 232,
   "topic_slug": "bitcoin-nodes-os-by-as-and-node-version",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "[quote=\"ViniciusCestarii, post:1, topic:232\"]\nNobody is likely running that many Android devices in those hosting providers. My guess is that these are Linux servers that nmap misread as Android, since Android uses the Linux kernel. I haven\u2019t confirmed this and I don\u2019t know why Vultr and Oracle stand out, though both groups are small.\n[/quote]\n\nThey both offer cheap ARM64 servers. Maybe that leaks into the scan?\n- https://www.vultr.com/products/vx1-compute/ \n- https://www.oracle.com/cloud/compute/arm/\n\nHetzner does too.\n\n---\n\nI checked my 15 nodes and you correctly classify all of them but two. They are both classified as Unknown.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": true,
   "admin": false,
   "staff": true,
@@ -54,9 +59,15 @@
   "excerpt": "They both offer cheap ARM64 servers. Maybe that leaks into the scan? \n\n<a href=\"https://www.vultr.com/products/vx1-compute/\">https://www.vultr.com/products/vx1-compute/</a>\n<a href=\"https://www.oracle.com/cloud/compute/arm/\" class=\"inline-onebox\">Ampere A1 Compute</a>\n\nHetzner does too. \n\nI checked my 15 nodes and you correctly classify all of them but two. They are both classified as Unknown.",
   "truncated": true,
   "post_url": "/t/bitcoin-nodes-os-by-as-and-node-version/232/3",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "heart",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,
