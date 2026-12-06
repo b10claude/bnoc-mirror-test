@@ -379,3 +379,52 @@ dutenrapha | 2026-11-25 16:19:23 UTC | #11
 
 -------------------------
 
+ifuensan | 2026-12-05 20:39:05 UTC | #12
+
+Thanks for sharing this @ismaelsadeeq, really useful work. I cross-checked your CVE exposure table against my data. I used nodes reachable within the last 48h (as of Dec 5), merged from three sources: my crawler (a fork of [ayeowch/bitnodes](https://github.com/ayeowch/bitnodes)), bitnod.es, and my own peer-observer instance. Affected ranges come from the bitcoincore.org advisories, with backports taken into account. The denominators are 9,685 Core nodes on clearnet, 12,153 on onion and 5,136 on I2P.
+
+| CVE | clearnet | onion | i2p | yours |
+|----|----|----|----|----|
+| CVE-2024-52911 | 33.3% | 13.3% | 4.3% | 37.4% |
+| CVE-2025-46598 | 49.0% | 40.3% | 29.1% | 53.4% |
+| CVE-2025-54604/5 | 35.6% | 16.3% | 5.5% | 39.7% |
+| CVE-2025-62861 | **13.5%** | 8.1% | 3.6% | **40.3%** |
+| CVE-2025-62860 | 36.2% | 17.3% | 6.2% | 40.3% |
+
+[details="Full table (14 CVEs)"]
+
+| CVE | clearnet | onion | i2p | yours |
+|----|----|----|----|----|
+| CVE-2018-17144 | 0.1% | 0.0% | 0.0% | 0.3% |
+| CVE-2024-52912 | 1.5% | 0.0% | 0.0% | 1.8% |
+| CVE-2024-35202 | 4.7% | 1.3% | 0.1% | 5.1% |
+| CVE-2024-52911 | 33.3% | 13.3% | 4.3% | 37.4% |
+| CVE-2024-52919 | 33.4%¹ | 13.3% | 4.3% | 2.5% |
+| CVE-2025-46598 | 49.0% | 40.3% | 29.1% | 53.4% |
+| CVE-2025-54604 | 35.6% | 16.3% | 5.5% | 39.7% |
+| CVE-2025-54605 | 35.6% | 16.3% | 5.5% | 39.7% |
+| CVE-2025-62861 | 13.5% | 8.1% | 3.6% | 40.3% |
+| CVE-2025-62860 | 36.2%² | 17.3% | 6.2% | 40.3% |
+| CVE-2025-62859 | 36.5% | 17.5% | 6.5% | 40.6% |
+| CVE-2026-117349 | 69.3% | 48.8% | 40.1% | 81.9% |
+| CVE-2026-117350 | 69.3%³ | 48.8% | 40.1% | 6.4% |
+| CVE-2026-117346 | 69.3% | 48.8% | 40.1% | 81.9% |
+
+¹ We follow the advisory (<29.0); you treat v22's rate-limiting as sufficient (<22.0).
+² Upper bound: only nodes with a `-whitelist` covering the Tor proxy are affected.
+³ Upper bound: non-Linux only, and we can't see the OS. Your figure is the meaningful one here.
+
+[/details]
+
+**Takeaways**
+
+1. **On clearnet we're within about 4 points of your figures**, which fits the two weeks of upgrades between your crawl and ours.
+2. **CVE-2025-62861 looks overcounted.** According to [its advisory](https://bitcoincore.org/en/2026/11/10/disclose-cve-2025-62861/), it only affects 28.0–28.2 and 29.0–29.1, because TRUC sibling eviction arrived in v28.0. 62860, on the other hand, affects everything before 28.3/29.2/30.0. Giving both the same percentage suggests that pre-28 nodes are being counted for 62861.
+3. **Onion and I2P are much less exposed than clearnet**, as you suspected.
+
+**Caveats.** For 52919 I follow the advisory (<29.0) and you follow NVD (<22.0); both readings are defensible.
+
+Hope this helps.
+
+-------------------------
+
