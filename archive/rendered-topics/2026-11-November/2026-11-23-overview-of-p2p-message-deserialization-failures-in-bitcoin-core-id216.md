@@ -501,3 +501,25 @@ Took a look at the PR, planning to help reviewing there, but it reminds me of th
 
 -------------------------
 
+ajtowns | 2026-12-06 23:11:01 UTC | #21
+
+[quote="sipa, post:19, topic:216"]
+However, I don’t think that weighs up against the “don’t break userspace” philosophy: undeserializable messages are objectively not harmful to us, compared to the demands imposed on us by other (even honest) peers, so there is no reason to suddenly treat them all as disconnectable offenses.
+[/quote]
+
+What are the benefits of disconnecting? IMO the main one is that people writing/running broken software get a clearer signal that there's a problem (disconnects are more visible than "my tx didn't actually go anywhere after I sent it?"). Is it better for broken software to not work at all (disconnect leads to not seeing any blocks or txs, rather than just your txs failing to relay, eg), or to work partially? Probably depends -- at development time, better to always fail completely; if it's distributed to users, maybe better for it to work 90% or 50% of the time, rather than 0%?
+
+Could consider a debug-level option `-disconnect-on-bad-msg` or so and encourage people to use that when testing their clients, but leave it defaulted to off. Otherwise, disconnecting as soon as something goes wrong on new features, while leaving old ones as tolerant as they've always been seems a reasonable compromise approach?
+
+-------------------------
+
+b10c | 2026-12-07 03:29:55 UTC | #22
+
+[quote="ajtowns, post:21, topic:216"]
+Could consider a debug-level option `-disconnect-on-bad-msg` or so and encourage people to use that when testing their clients, but leave it defaulted to off.
+[/quote]
+
+Probably good to have it on by default on regtest to trigger in our functional tests and others running their software in CI against regtest nodes. I think @pinheadmz has a project where he does this for some downstream software.
+
+-------------------------
+

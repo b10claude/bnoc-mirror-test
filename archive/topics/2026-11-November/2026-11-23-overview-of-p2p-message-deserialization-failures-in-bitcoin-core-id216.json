@@ -13,13 +13,13 @@
   ],
   "tags_descriptions": {},
   "created_at": "2026-11-23T20:32:53.013Z",
-  "last_posted_at": "2026-12-02T23:57:05.423Z",
-  "posts_count": 20,
-  "reply_count": 5,
+  "last_posted_at": "2026-12-07T03:26:52.192Z",
+  "posts_count": 22,
+  "reply_count": 7,
   "like_count": 17,
-  "views": 137,
-  "participant_count": 3,
-  "word_count": 6418,
+  "views": 156,
+  "participant_count": 4,
+  "word_count": 6709,
   "archetype": "regular",
   "visible": true,
   "closed": false,
@@ -39,10 +39,10 @@
       "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png"
     },
     "last_poster": {
-      "id": 23,
-      "username": "edilmedeiros",
-      "name": "Edil Medeiros",
-      "avatar_template": "/user_avatar/bnoc.xyz/edilmedeiros/{size}/82_2.png"
+      "id": 2,
+      "username": "b10c",
+      "name": "b10c",
+      "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png"
     },
     "participants": [
       {
@@ -50,7 +50,7 @@
         "username": "b10c",
         "name": "b10c",
         "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png",
-        "post_count": 16
+        "post_count": 17
       },
       {
         "id": 23,
@@ -64,6 +64,13 @@
         "username": "sipa",
         "name": "Pieter Wuille",
         "avatar_template": "/user_avatar/bnoc.xyz/sipa/{size}/37_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 16,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/bnoc.xyz/ajtowns/{size}/64_2.png",
         "post_count": 1
       }
     ]
