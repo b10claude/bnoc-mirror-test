@@ -1,6 +1,6 @@
 # Wiki: Resources for monitoring and network data
 
-deadmanoz | 2026-10-09 14:57:11 UTC | #1
+deadmanoz | 2026-12-08 09:45:46 UTC | #1
 
 A topic for various sites and datasets relating to monitoring and network data:
 
@@ -9,6 +9,7 @@ A topic for various sites and datasets relating to monitoring and network data:
 - https://blockchair.com/bitcoin/nodes Bitcoin node counts (there's also an [API](https://api.blockchair.com/bitcoin/nodes))
 - https://statoshi.info/  Realtime Bitcoin Node Stats
 - https://p2pobservatory.networks.imdea.org/analysis?network=bitcoin Numbers on reachable IPv4 and IPv6 nodes
+- https://groups.inf.ed.ac.uk/blockchainlab/edi-dashboard/network Edinburgh Decentralisation Index: node concentration per organisation and country
 
 -------------------------
 
@@ -66,6 +67,19 @@ Resources:
 * <https://dashboard.asmap.org/> : how ASmap builds change across Bitcoin Core releases (routing drift, IP/ASN coverage)
 * <https://stratum.work/> : real-time view of mining pools' Stratum V1 job templates (coinbase, merkle branches, first tx)
 * <https://mmm.deadmanoz.xyz/> : Merge Mining Monitor, which recovers Bitcoin stale and orphan blocks from merge-mined child chains (see [146](https://bnoc.xyz/t/introducing-the-merge-mining-monitor/146?u=m4ycon))
+
+-------------------------
+
+jorisstrakeljahn | 2026-12-08 09:47:49 UTC | #10
+
+While researching, I found a site and crawler that I think nobody has mentioned here before, so I added it to the list above. The Blockchain Technology Lab at the University of Edinburgh measures the decentralisation of different blockchains across several layers (consensus, tokenomics, software, network, geography, governance).
+
+As far as I understand, they crawl the networks themselves. They took the protocol code from Bitnodes and wrote their own crawler around it, which also covers Bitcoin Cash, Dogecoin, Litecoin and Zcash. The code on GitHub shows that their crawler still connects with the Bitnodes user agent `/bitnodes.io:0.3/`. And they don't publish node lists, just the charts on their dashboard. 
+Code: https://github.com/Blockchain-Decentralisation-Index/network-decentralization
+
+I also found two papers from their group that might be interesting for some:
+- https://arxiv.org/abs/2211.01291 splits decentralisation into layers. For each layer it asks who controls which resource and what breaks if one party controls too much (case study of Bitcoin)
+- https://arxiv.org/abs/2501.18279 shows how decentralisation is measured on the consensus and token layers and how time windows, thresholds and clustering change the result
 
 -------------------------
 

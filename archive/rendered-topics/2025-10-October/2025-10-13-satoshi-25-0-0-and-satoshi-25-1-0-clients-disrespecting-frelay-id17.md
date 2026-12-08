@@ -1,6 +1,6 @@
 # /Satoshi:25.0.0/ and /Satoshi:25.1.0/ clients disrespecting fRelay
 
-b10c | 2026-10-19 20:54:13 UTC | #1
+b10c | 2026-12-07 04:56:03 UTC | #1
 
 These IP addresses of v25.0 / v25.1 clients disrespecting fRelay were shared with me. They belong to different cloud providers (seeing Hetzner, Google, AWS, ...):
 
@@ -526,6 +526,28 @@ of the 587 peers I checked (not exhaustive, there may be more), there were only 
 stratospher | 2026-11-04 23:24:13 UTC | #7
 
 getting them from DNS seeds as well.
+
+-------------------------
+
+danielabrozzoni | 2026-12-07 16:21:20 UTC | #8
+
+I noticed these nodes while working on nodes.danielabrozzoni.com, the number of Core 25.0/25.1 was suspiciously high: 
+
+![image|690x425, 100%](upload://20ls7aU8DpoaW4hkc56IAjc4FCg.png)
+
+On the website I try to deduplicate nodes running on multiple networks using getaddr fingerprinting, but I initially wasn't able to deduplicate these, because they wouldn't send any getaddr response. I had to downgrade my protocol to 70015 to receive a getaddr response - thanks strat for pointing this out above :slight_smile: 
+
+I tried connecting to them a couple of times to do some tests,  I noticed that after I hang up, they refuse any new connection from the same IP until about 60 s after the first one was made.
+
+This is the updated list I see, they're 888 addresses in total, 444 on ipv4 and 444 on ipv6: https://gist.github.com/danielabrozzoni/f18b60de446e93efa6621ffac1c14351
+
+-------------------------
+
+b10c | 2026-12-07 19:04:16 UTC | #9
+
+Do you want to add these IPs to https://bitcoin-noc.github.io/network-entities/ via https://github.com/bitcoin-noc/network-entities ? I've been meaning to do this, had forgotten about these.
+
+Opened https://github.com/bitcoin-noc/network-entities/issues/9
 
 -------------------------
 

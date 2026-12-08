@@ -1,8 +1,8 @@
 {
   "id": 214,
-  "title": "Block staller /Satoshi:0.19.0.1/",
-  "fancy_title": "Block staller /Satoshi:0.19.0.1/",
-  "slug": "block-staller-satoshi-0-19-0-1",
+  "title": "Block staller /Satoshi:0.19.0.1/ (ViaBTC bitpeer)",
+  "fancy_title": "Block staller /Satoshi:0.19.0.1/ (ViaBTC bitpeer)",
+  "slug": "block-staller-satoshi-0-19-0-1-viabtc-bitpeer",
   "category_id": 14,
   "tags": [
     {
@@ -13,13 +13,13 @@
   ],
   "tags_descriptions": {},
   "created_at": "2026-11-20T19:26:03.757Z",
-  "last_posted_at": "2026-12-07T11:02:03.595Z",
-  "posts_count": 5,
+  "last_posted_at": "2026-12-08T05:11:20.695Z",
+  "posts_count": 6,
   "reply_count": 0,
-  "like_count": 3,
-  "views": 84,
+  "like_count": 5,
+  "views": 98,
   "participant_count": 3,
-  "word_count": 1145,
+  "word_count": 1164,
   "archetype": "regular",
   "visible": true,
   "closed": false,
@@ -39,10 +39,10 @@
       "avatar_template": "/user_avatar/bnoc.xyz/stratospher/{size}/134_2.png"
     },
     "last_poster": {
-      "id": 3,
-      "username": "mzumsande",
-      "name": "Martin Zumsande",
-      "avatar_template": "/user_avatar/bnoc.xyz/mzumsande/{size}/11_2.png"
+      "id": 2,
+      "username": "b10c",
+      "name": "b10c",
+      "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png"
     },
     "participants": [
       {
@@ -50,7 +50,7 @@
         "username": "b10c",
         "name": "b10c",
         "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png",
-        "post_count": 3
+        "post_count": 4
       },
       {
         "id": 3,

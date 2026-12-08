@@ -159,3 +159,66 @@ There exists prior work on this called https://sumanjeet.duckdns.org/docs/autona
 
 -------------------------
 
+naiyoma | 2026-12-07 17:34:39 UTC | #8
+
+In November, I ran a clearnet node on Starlink and realized that none of the addresses I was self-announcing were reachable.
+
+
+
+This is old data from November, covering only 6 days. I was looking at the two cases: when we announce our own entry `mapLocalHost` vs when we announce the address a peer reports seeing us at `addrlocal`.
+| Announced address | Count | Where it came from | Why unreachable |
+|---|---|---|---|
+| old IPv6 (previous prefix) | 114 / 217 | own entry   | no longer exists |
+| CGNAT IPv4 | 78 | peers' view (`addrlocal`) | CGNAT, inbound impossible |
+| peer's own IP echoed back | 14 | peers' view | not my address |
+| current stable IPv6 | 0| — | never announced |
+
+**Starlink rotation**
+So far, from what I have observed, Starlink doesn't rotate on a fixed schedule.
+The IPv6 prefix changed twice in about a month. The CGNAT IPv4 address changed
+on 3 of 6 nights, always between 00:30 and 02:00 UTC.
+
+**Announcing the old address**
+After the prefix change, my node kept announcing the address from the old
+prefix, about half of all its self-announcements, each with a fresh timestamp.
+I think this is because `Discover()` only reads the interface addresses once, at startup, and nothing removes them later.
+So unless I restart, it announces an address that no longer exists, and the fresh timestamp keeps it from aging out of other nodes' addrman.
+
+
+
+I like the idea of a `reachable` message. I think in this case we will need to change the scoring as well.
+
+Some improvements I had in mind:
+
+1. **Refresh local addresses periodically**, not just at startup: add new
+   interface addresses and remove ones that are gone. 
+
+2. **Better documentation for home-node operators** (e.g. a
+   `doc/reachability.md`): how to check whether you're reachable, home NAT vs
+   CGNAT, the IPv6 firewall, and what to use instead (Tor/I2P, `-discover=0`).
+   I didn't realize myself that behind CGNAT there's no way to make IPv4
+   reachable from my side.
+
+-------------------------
+
+b10c | 2026-12-07 19:12:53 UTC | #9
+
+Agree with both improvements!
+
+For 1., can you check if your IP changing also means your connections all dropped?
+
+-------------------------
+
+Razor | 2026-12-08 09:03:29 UTC | #10
+
+[quote="b10c, post:7, topic:233"]
+There could be a new protocol message `reachable` or feature-message instead of a self-announcement which a node sends to outbound peers on startup and after loosing it’s (inbound) connections.
+
+[/quote]
+
+I wonder if this approach would be wanted: add a fast-track for address relay, which has shorter wait times and also shorter retention times. It would be an opt-in option. Fast-track peers can try connections more often and flush addrman sooner. You might need to have all the fast-track peers in a different table, such that a spammer on the fast-track doesn't affect the normal-track state. Also, make it opt-in.
+
+The disadvantage is that it would generate more bandwith. But it might solve a lot of address relay issues I've seen here, including this one.
+
+-------------------------
+

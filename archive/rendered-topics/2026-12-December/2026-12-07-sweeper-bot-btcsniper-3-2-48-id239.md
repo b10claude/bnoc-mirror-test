@@ -32,3 +32,9 @@ All times are UTC on 2026-12-03 and taken from the `debug.log` of the node
 
 -------------------------
 
+b10c | 2026-12-08 05:12:11 UTC | #2
+
+tracked in [bitcoin-noc.github.io/network-entities/btcsniper/](https://bitcoin-noc.github.io/network-entities/btcsniper/)
+
+-------------------------
+
