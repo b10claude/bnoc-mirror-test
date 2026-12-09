@@ -1,6 +1,6 @@
 # Wiki: Resources for monitoring and network data
 
-deadmanoz | 2026-12-08 09:45:46 UTC | #1
+deadmanoz | 2026-12-08 16:24:48 UTC | #1
 
 A topic for various sites and datasets relating to monitoring and network data:
 
@@ -10,6 +10,7 @@ A topic for various sites and datasets relating to monitoring and network data:
 - https://statoshi.info/  Realtime Bitcoin Node Stats
 - https://p2pobservatory.networks.imdea.org/analysis?network=bitcoin Numbers on reachable IPv4 and IPv6 nodes
 - https://groups.inf.ed.ac.uk/blockchainlab/edi-dashboard/network Edinburgh Decentralisation Index: node concentration per organisation and country
+- https://nodes.danielabrozzoni.com/ Nodes by network combination
 
 -------------------------
 

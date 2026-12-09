@@ -1,17 +1,17 @@
 # Block staller /Satoshi:0.19.0.1/ (ViaBTC bitpeer)
 
-stratospher | 2026-12-08 05:10:55 UTC | #1
+stratospher | 2026-12-09 05:50:12 UTC | #1
 
-`3.72.130.203` announces new blocks to frank (`blocksonly=1` which means no mempool/compact block I think) and then never sends them. frank disconnects this peer but it reconnects back in 60 seconds.
+`3.72.130.203` announces new blocks to peer-observer node `frank` (`blocksonly=1` which means no mempool/compact block) and then never sends them. Node `frank` disconnects this peer but it reconnects back in 60 seconds.
 
-- on nov 10: it was 6/135 blocks which `3.72.130.203` announced first and stalled
-- on nov 19: it grew to 95/162 blocks which stalled 
+- on 2026-11-10: it was 6/135 blocks which `3.72.130.203` announced first and stalled
+- on 2026-11-19: it grew to 95 out of 162 blocks which stalled 
 
-so seeing logs like `Timeout downloading block 976505, disconnecting peer=883` much more frequently now. depending on how much stalling happened - frank can be few blocks behind the tip compared to other nodes.
+So seeing logs like `Timeout downloading block 976505, disconnecting peer=883` much more frequently now. Depending on how much stalling happened - `frank` can be few blocks behind the tip compared to other nodes.
 
-- on nov 19: 62% of the time frank was at chain tip, 24% of the time was 1 block behind, 11% of the time was 2 blocks behind and 4% of the time was 3-4 blocks behind.
+- on 2026-11-19: 62% of the time `frank` was at chain tip, 24% of the time was 1 block behind, 11% of the time was 2 blocks behind and 4% of the time was 3-4 blocks behind.
 
-version message says `/Satoshi:0.19.0.1/`, protocol 70015, blocks=0, us=0.0.0.0:0, txrelay=0, AS16509 (Amazon)
+The clients version message says `/Satoshi:0.19.0.1/`, protocol 70015, blocks=0, us=0.0.0.0:0, txrelay=0, AS16509 (Amazon)
 
 -------------------------
 

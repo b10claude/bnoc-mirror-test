@@ -13,9 +13,9 @@
   "reply_to_post_number": 2,
   "quote_count": 1,
   "incoming_link_count": 0,
-  "reads": 5,
-  "readers_count": 4,
-  "score": 1.0,
+  "reads": 8,
+  "readers_count": 7,
+  "score": 61.6,
   "yours": false,
   "topic_id": 242,
   "topic_slug": "mempool-observer-0-1-0-relaying-all-transactions-to-everyone",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "[quote=\"b10c, post:2, topic:242\"]\n* The KIT DSN dashboard for this is sadly mostly broken for the last month.\n\n[/quote]\n\nI'm working on it. Hope to have it fixed by the end of the week.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 2
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,20 @@
   "excerpt": "I\u2019m working on it. Hope to have it fixed by the end of the week.",
   "truncated": true,
   "post_url": "/t/mempool-observer-0-1-0-relaying-all-transactions-to-everyone/242/4",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "heart",
+      "type": "emoji",
+      "count": 1
+    },
+    {
+      "id": "hugs",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

@@ -13,9 +13,9 @@
   "reply_to_post_number": 8,
   "quote_count": 0,
   "incoming_link_count": 0,
-  "reads": 5,
-  "readers_count": 4,
-  "score": 1.0,
+  "reads": 8,
+  "readers_count": 7,
+  "score": 1.4,
   "yours": false,
   "topic_id": 17,
   "topic_slug": "satoshi-25-0-0-and-satoshi-25-1-0-clients-disrespecting-frelay",
@@ -45,7 +45,12 @@
   },
   "bookmarked": false,
   "raw": "Do you want to add these IPs to https://bitcoin-noc.github.io/network-entities/ via https://github.com/bitcoin-noc/network-entities ? I've been meaning to do this, had forgotten about these.\n\nOpened https://github.com/bitcoin-noc/network-entities/issues/9",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": true,
   "admin": false,
   "staff": true,
@@ -60,9 +65,15 @@
   "excerpt": "Do you want to add these IPs to <a href=\"https://bitcoin-noc.github.io/network-entities/\" class=\"inline-onebox\">Bitcoin network entities</a> via <a href=\"https://github.com/bitcoin-noc/network-entities\" class=\"inline-onebox\">GitHub - bitcoin-noc/network-entities: Unusual, misbehaving, and possibly malicious entities on the Bitcoin peer-to-peer network \u00b7 GitHub</a> ? I\u2019ve been meaning to do this, had forgotten about these. \nOpened <a href=\"https://github.com/bitcoin-noc/network-entities/issues/9\" class=\"inline-onebox\">Add /Satoshi:25.0.0/ and /Satoshi:&hellip;</a>",
   "truncated": true,
   "post_url": "/t/satoshi-25-0-0-and-satoshi-25-1-0-clients-disrespecting-frelay/17/9",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

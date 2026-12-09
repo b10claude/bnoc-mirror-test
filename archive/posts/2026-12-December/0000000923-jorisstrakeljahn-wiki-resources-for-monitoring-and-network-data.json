@@ -13,9 +13,9 @@
   "reply_to_post_number": null,
   "quote_count": 0,
   "incoming_link_count": 0,
-  "reads": 2,
-  "readers_count": 1,
-  "score": 0.4,
+  "reads": 5,
+  "readers_count": 4,
+  "score": 46.0,
   "yours": false,
   "topic_id": 37,
   "topic_slug": "wiki-resources-for-monitoring-and-network-data",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "While researching, I found a site and crawler that I think nobody has mentioned here before, so I added it to the list above. The Blockchain Technology Lab at the University of Edinburgh measures the decentralisation of different blockchains across several layers (consensus, tokenomics, software, network, geography, governance).\n\nAs far as I understand, they crawl the networks themselves. They took the protocol code from Bitnodes and wrote their own crawler around it, which also covers Bitcoin Cash, Dogecoin, Litecoin and Zcash. The code on GitHub shows that their crawler still connects with the Bitnodes user agent `/bitnodes.io:0.3/`. And they don't publish node lists, just the charts on their dashboard. \nCode: https://github.com/Blockchain-Decentralisation-Index/network-decentralization\n\nI also found two papers from their group that might be interesting for some:\n- https://arxiv.org/abs/2211.01291 splits decentralisation into layers. For each layer it asks who controls which resource and what breaks if one party controls too much (case study of Bitcoin)\n- https://arxiv.org/abs/2501.18279 shows how decentralisation is measured on the consensus and token layers and how time windows, thresholds and clustering change the result",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "While researching, I found a site and crawler that I think nobody has mentioned here before, so I added it to the list above. The Blockchain Technology Lab at the University of Edinburgh measures the decentralisation of different blockchains across several layers (consensus, tokenomics, software, ne&hellip;",
   "truncated": true,
   "post_url": "/t/wiki-resources-for-monitoring-and-network-data/37/10",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "heart",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

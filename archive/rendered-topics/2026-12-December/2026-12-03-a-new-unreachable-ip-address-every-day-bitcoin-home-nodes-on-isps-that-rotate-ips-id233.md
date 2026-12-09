@@ -222,3 +222,59 @@ The disadvantage is that it would generate more bandwith. But it might solve a l
 
 -------------------------
 
+b10c | 2026-12-08 16:07:47 UTC | #11
+
+[quote="Razor, post:10, topic:233"]
+add a fast-track for address relay, which has shorter wait times and also shorter retention times.
+[/quote]
+
+Can you clarify what you mean with fast-track? What are the "wait times" here? I understand  shorter retention means we keep them in address manager for a shorter duration than other addresses.
+
+-------------------------
+
+Razor | 2026-12-08 22:49:09 UTC | #12
+
+I'm going to give a more concrete example. Let me lay out some generic nomenclature first:
+
+* state: the internal state of a node, in order to store the addrman tables
+* network state: the states of all honest nodes as a group
+* convergence: the process under which the network state transitions to a desired state
+* rate of converge: how fast the convergence happens, by defining a distance between the current network state and the desired network state
+
+In our case, the desired network state is the one in which every honest node's `new` table is empty, and their `tried` table contains only valid addresses.
+
+Practically, the network will never achieve the desired state as nodes continuously join and leave the network. But we can think about the network getting as close as possible to that desired state.
+
+What we want is, generally, a high rate of convergence. My LLM tells that for a bitcoin node to be widely known, it takes days or weeks. Let's call that a low rate of convergence. Let's say, instead, that we want to get that number down to 24 hours. Then, we could try modifying some of the parameters (see below) to achieve that.
+
+Here's the more concrete example. I'm just learning addrman, so I tried understanding it with the help of an LLM. And I also used it to extract these parameters:
+
+```text
+MAX_ADDR_TO_SEND = how many addresses can I send in a single ADDR message (default 1000)
+ADDRMAN_HORIZON = after how many days an address is considered stale/terrible (default 30 days)
+ADDRMAN_MAX_FAILURES = after this many attempts, flush the address under some conditions (default 10)
+ADDRMAN_RETRIES = after how many failed attempts an address is considered terrible (default 3)
+FEELER_INTERVAL = how often to try addresses from new and tried (default 2 minutes)
+ROTATE_ADDR_RELAY_DEST_INTERVAL = how often to change the peers to which you relay addresses (default 24 hours)
+AVG_ADDRESS_BROADCAST_INTERVAL = how often to gossip received addresses (default 30 seconds)
+AddrInfo::GetChance() = connection retry cooldown after failed attempt (default 10 minutes)
+```
+
+When I was mentioning the fast-track, I was thinking of changing these parameters in order to increase the convergence rate. For example:
+```text
+MAX_ADDR_TO_SEND = 2000
+ADDRMAN_HORIZON = 1 day
+ADDRMAN_MAX_FAILURES = 3
+ADDRMAN_RETRIES = 2
+FEELER_INTERVAL = 15 s
+ROTATE_ADDR_RELAY_DEST_INTERVAL = 1 hour
+AVG_ADDRESS_BROADCAST_INTERVAL = 5 seconds
+AddrInfo::GetChance() = 1 min
+```
+
+The fast-track would use these changed parameters, and would be separate from the classic addrman.
+
+The convergence rate will affect **address propagation** for new nodes, but also the **address flushing** for offline nodes. It seems that the problems in this post are related to how long those two types of events take.
+
+-------------------------
+
