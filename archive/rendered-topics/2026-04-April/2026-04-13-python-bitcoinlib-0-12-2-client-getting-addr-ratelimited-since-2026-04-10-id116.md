@@ -1,6 +1,6 @@
 # /python-bitcoinlib:0.12.2/ client getting addr-ratelimited (since 2026-04-10)
 
-b10c | 2026-04-13 13:42:32 UTC | #1
+b10c | 2026-12-07 04:58:52 UTC | #1
 
 Since 2026-04-10 at about 16:30 UTC I've seen multiple IPv4 addresses connect to my monitoring nodes gossiping addresses via `addr` (and not `addrv2`) at a higher rate. These addresses are frequently rate-limited.  
 
@@ -122,6 +122,12 @@ naiyoma | 2026-09-02 15:12:59 UTC | #9
 Since August 25, I’ve seen a steady increase in the number of addresses being rate-limted as well as the number of addresses received
 
 ![addr|690x213](upload://xvbmzPMTBbTxI27M2Lq98HPnEJJ.png)
+
+-------------------------
+
+b10c | 2026-12-09 21:24:19 UTC | #10
+
+There's a code example in https://github.com/petertodd/python-bitcoinlib/blob/master/examples/send-addrs-msg.py that has a very similar footprint to the version handshakes I've received. It might have been adapted and used.
 
 -------------------------
 
