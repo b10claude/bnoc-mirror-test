@@ -47,8 +47,8 @@
         "notify_on_staff_accept_solved": "false",
         "empty_box_on_unsolved": "false"
       },
-      "topics_day": 1,
-      "topics_week": 3,
+      "topics_day": 0,
+      "topics_week": 1,
       "topics_month": 15,
       "topics_year": 50,
       "topics_all_time": 64,
@@ -203,7 +203,7 @@
         "enable_topic_voting": null
       },
       "topics_day": 0,
-      "topics_week": 2,
+      "topics_week": 0,
       "topics_month": 6,
       "topics_year": 9,
       "topics_all_time": 11,
