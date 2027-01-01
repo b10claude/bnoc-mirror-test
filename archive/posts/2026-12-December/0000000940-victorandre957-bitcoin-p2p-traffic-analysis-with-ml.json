@@ -12,10 +12,10 @@
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 1,
-  "reads": 8,
-  "readers_count": 7,
-  "score": 36.6,
+  "incoming_link_count": 6,
+  "reads": 16,
+  "readers_count": 15,
+  "score": 63.2,
   "yours": false,
   "topic_id": 246,
   "topic_slug": "bitcoin-p2p-traffic-analysis-with-ml",
@@ -72,6 +72,5 @@
   "can_accept_answer": false,
   "can_unaccept_answer": false,
   "accepted_answer": false,
-  "topic_accepted_answer": null,
-  "can_vote": false
+  "topic_accepted_answer": null
 }

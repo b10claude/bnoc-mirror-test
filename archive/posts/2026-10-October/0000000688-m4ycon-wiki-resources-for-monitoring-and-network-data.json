@@ -7,15 +7,15 @@
   "cooked": "<p>This list was previously on my <a href=\"https://gist.github.com/m4ycon/faa8b141a501c2c5c6cc3c4e5310da3d\" rel=\"noopener nofollow ugc\">gist</a> as a personal list, as b10c mentioned, but I think it fits better here.</p>\n<p>Here are some links that I found while reading bitcoin related stuff, probably you\u2019ll find most of them here at BNOC.</p>\n<p>Other resource aggregators:</p>\n<ul>\n<li><a href=\"https://bitcoin-noc.github.io/map-of-bitcoin-monitoring/\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Map of Bitcoin Monitoring</a></li>\n<li><a href=\"https://www.lopp.net/bitcoin-information.html\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Bitcoin Information &amp; Educational Resources</a></li>\n</ul>\n<p>Resources:</p>\n<ul>\n<li>Alternatives to <a href=\"https://bitnodes.io/\" rel=\"noopener nofollow ugc\">https://bitnodes.io/</a> while a WIP is happening\n<ul>\n<li><a href=\"https://bitnod.es/\" rel=\"noopener nofollow ugc\">https://bitnod.es/</a></li>\n<li><a href=\"https://bitdis.org/\" rel=\"noopener nofollow ugc\">https://bitdis.org/</a></li>\n</ul>\n</li>\n<li><a href=\"https://census.yonson.dev/\" rel=\"noopener nofollow ugc\">https://census.yonson.dev/</a> : listening nodes and the acceptance ratio for a given feature</li>\n<li><a href=\"https://github.com/bitcoin-data\" rel=\"noopener nofollow ugc\">bitcoin-data</a> org hosts many Bitcoin datasets: GitHub issue and PR backups (bitcoin, bips, secp256k1, gui), network stats archives, Bitcoin Core addrman exports, stale blocks, mining pool coinbase tags and addresses, block arrival times, P2P health metrics, and many others.</li>\n<li><a href=\"https://willcl-ark.github.io/dnsseedrs/\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Bitcoin DNS Seeder Network Snapshot</a> : detailed dashboard focused on Bitcoin DNS seeders, providing information about node distribution, classification (such as \u201cGood Nodes\u201d), and possible Sybil attacks, based on IP prefixes and ASNs</li>\n<li><a href=\"https://bitcoindatalabs.github.io/bitcoin-mining-pools/#forensics\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Bitcoin Mining Pools | Bitcoin Data Labs</a> : various mining-related data. E.g.: the probability of pool X mining block N+1 given that it mined block N, reported vs. actual hash rate</li>\n<li><a href=\"https://bitcoindatalabs.org/\" rel=\"noopener nofollow ugc\">https://bitcoindatalabs.org/</a> : data about lightning, mining, some visualizations about bitcoin ecosystem, funding, graph of contributors and their level of influence</li>\n<li><a href=\"https://21.ninja/\" rel=\"noopener nofollow ugc\">https://21.ninja/</a> : open-source empirical data and metrics on Bitcoin\u2019s P2P network (dns seeds, reachability\u2026)</li>\n<li><a href=\"https://octavio.xyz/projects/dns-monitoring/\" rel=\"noopener nofollow ugc\">https://octavio.xyz/projects/dns-monitoring/</a> : DNS seed monitor tracking advertised, reachable, stale and duplicate addresses per seed</li>\n<li><a href=\"https://dns-seed.github.io/\" rel=\"noopener nofollow ugc\">https://dns-seed.github.io/</a> : health status of Bitcoin Core\u2019s DNS seeds (IPv4/IPv6 responses per seed)</li>\n<li><a href=\"https://demo.peer.observer/\" rel=\"noopener nofollow ugc\">https://demo.peer.observer/</a> : public demo of peer-observer, a tool for detecting attacks and anomalies on the Bitcoin P2P network</li>\n<li><a href=\"https://mainnet.observer/\" rel=\"noopener nofollow ugc\">https://mainnet.observer/</a> : on-chain statistics charts covering transactions, blocks, the UTXO set and mining</li>\n<li><a href=\"https://fork.observer/\" rel=\"noopener nofollow ugc\">https://fork.observer/</a> : chain tips from multiple nodes side by side, useful for spotting forks, stale blocks and reorgs</li>\n<li><a href=\"https://dune.com/murchandamus/opreturn-counts\" rel=\"noopener nofollow ugc\">https://dune.com/murchandamus/opreturn-counts</a> : dashboard tracking OP_RETURN output counts over time</li>\n<li><a href=\"https://data.bnoc.xyz/\">https://data.bnoc.xyz/</a> : BNOC shared datasets (node and mempool data, packet captures, addrman exports) (see <a href=\"https://bnoc.xyz/t/a-bnoc-data-share/114\">114</a>)</li>\n<li><a href=\"https://dashboard.asmap.org/\" rel=\"noopener nofollow ugc\">https://dashboard.asmap.org/</a> : how ASmap builds change across Bitcoin Core releases (routing drift, IP/ASN coverage)</li>\n<li><a href=\"https://stratum.work/\" rel=\"noopener nofollow ugc\">https://stratum.work/</a> : real-time view of mining pools\u2019 Stratum V1 job templates (coinbase, merkle branches, first tx)</li>\n<li><a href=\"https://mmm.deadmanoz.xyz/\" rel=\"noopener nofollow ugc\">https://mmm.deadmanoz.xyz/</a> : Merge Mining Monitor, which recovers Bitcoin stale and orphan blocks from merge-mined child chains (see <a href=\"https://bnoc.xyz/t/introducing-the-merge-mining-monitor/146\">146</a>)</li>\n</ul>",
   "post_number": 9,
   "post_type": 1,
-  "posts_count": 5,
+  "posts_count": 6,
   "updated_at": "2026-10-15T01:05:35.612Z",
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
   "incoming_link_count": 0,
-  "reads": 11,
-  "readers_count": 10,
-  "score": 77.2,
+  "reads": 15,
+  "readers_count": 14,
+  "score": 93.0,
   "yours": false,
   "topic_id": 37,
   "topic_slug": "wiki-resources-for-monitoring-and-network-data",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 3
+      "count": 4
     }
   ],
   "moderator": false,
@@ -63,11 +63,11 @@
     {
       "id": "heart",
       "type": "emoji",
-      "count": 3
+      "count": 4
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 3,
+  "reaction_users_count": 4,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

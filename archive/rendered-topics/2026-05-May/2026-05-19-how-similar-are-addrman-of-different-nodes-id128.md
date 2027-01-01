@@ -1,6 +1,6 @@
 # How similar are addrman of different nodes
 
-stratospher | 2026-05-21 10:22:31 UTC | #1
+stratospher | 2026-12-11 00:56:31 UTC | #1
 
 recently chatted with a few people about how similar the addrman of 2 nodes might be - that is how much of the ip addresses stored in the addrman of different nodes overlap and we decided to actually measure it. this post compares the addrman of 9 nodes.
 
@@ -11,7 +11,7 @@ addrman of 2 nodes tend to be more similar if they support the same networks.
 - the ~37% tried similarity for the 2 tor/i2p/clearnet nodes isn't because they know different addresses but because of different connection choices.
 ([skip to results](#p-424-interpretation-6))
 
-## the addrmen under consideration
+## the addrman under consideration
 
 all the addrman were downloaded around the same time on may 19. `getrawaddrman` RPC lets you download addrman in json format. i downloaded some of b10c’s addrman using the endpoint on [peer.observer](http://peer.observer) and compared it with my addrman.
 

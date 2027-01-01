@@ -1,6 +1,6 @@
 # Bitcoin Hashrate Hijacking Detected on Stratum V1
 
-b10c | 2026-11-27 15:43:04 UTC | #1
+b10c | 2026-12-07 04:55:36 UTC | #1
 
 I found this to be a good observation from Braiins:
 

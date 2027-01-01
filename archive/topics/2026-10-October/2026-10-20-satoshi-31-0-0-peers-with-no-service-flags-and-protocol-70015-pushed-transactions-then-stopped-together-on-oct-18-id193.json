@@ -3,7 +3,7 @@
   "title": "/Satoshi:31.0.0/ peers with no service flags and protocol 70015 pushed transactions, then stopped together on Oct 18",
   "fancy_title": "/Satoshi:31.0.0/ peers with no service flags and protocol 70015 pushed transactions, then stopped together on Oct 18",
   "slug": "satoshi-31-0-0-peers-with-no-service-flags-and-protocol-70015-pushed-transactions-then-stopped-together-on-oct-18",
-  "category_id": 6,
+  "category_id": 14,
   "tags": [
     {
       "id": 3,
@@ -17,7 +17,7 @@
   "posts_count": 12,
   "reply_count": 4,
   "like_count": 22,
-  "views": 167,
+  "views": 201,
   "participant_count": 4,
   "word_count": 1684,
   "archetype": "regular",
@@ -53,17 +53,17 @@
         "post_count": 4
       },
       {
-        "id": 43,
-        "username": "stratospher",
-        "name": "stratospher",
-        "avatar_template": "/user_avatar/bnoc.xyz/stratospher/{size}/134_2.png",
-        "post_count": 3
-      },
-      {
         "id": 97,
         "username": "benunskilled",
         "name": "Benunskilled",
         "avatar_template": "/user_avatar/bnoc.xyz/benunskilled/{size}/411_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 43,
+        "username": "stratospher",
+        "name": "stratospher",
+        "avatar_template": "/user_avatar/bnoc.xyz/stratospher/{size}/134_2.png",
         "post_count": 3
       },
       {

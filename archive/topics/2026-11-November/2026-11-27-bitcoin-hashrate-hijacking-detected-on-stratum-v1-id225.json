@@ -4,14 +4,25 @@
   "fancy_title": "Bitcoin Hashrate Hijacking Detected on Stratum V1",
   "slug": "bitcoin-hashrate-hijacking-detected-on-stratum-v1",
   "category_id": 6,
-  "tags": [],
+  "tags": [
+    {
+      "id": 14,
+      "name": "mining",
+      "slug": "mining"
+    },
+    {
+      "id": 15,
+      "name": "stratum",
+      "slug": "stratum"
+    }
+  ],
   "tags_descriptions": {},
   "created_at": "2026-11-27T15:43:04.818Z",
   "last_posted_at": "2026-11-27T15:50:09.662Z",
   "posts_count": 2,
   "reply_count": 0,
   "like_count": 1,
-  "views": 42,
+  "views": 58,
   "participant_count": 1,
   "word_count": 153,
   "archetype": "regular",

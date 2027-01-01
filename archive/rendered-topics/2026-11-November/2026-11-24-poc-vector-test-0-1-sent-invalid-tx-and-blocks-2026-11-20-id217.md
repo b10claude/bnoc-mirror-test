@@ -1,6 +1,6 @@
 # /poc-vector-test:0.1/ sent invalid tx and blocks (2026-11-20)
 
-stratospher | 2026-12-01 00:08:49 UTC | #1
+stratospher | 2026-12-07 04:56:25 UTC | #1
 
 On 2026-11-20, `/poc-vector-test:0.1/` connected to 2 of peer.observer nodes via tor exits and sent invalid transactions and blocks. everything was obviously rejected. but just tracking it here.
 

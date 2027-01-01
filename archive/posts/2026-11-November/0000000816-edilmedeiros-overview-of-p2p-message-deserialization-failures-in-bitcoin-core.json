@@ -7,7 +7,7 @@
   "cooked": "<p>What a coincidence, last week I did a deep dive week session with the team and we mostly followed <code>ProcessMessage</code> processing paths (handshake, address relay and something on transaction processing). One thing that I put on my todo list was to check if the exception treatment on <code>ProcessMessages</code> was reporting useful/enough information; seems so, but maybe could be improved? I also wonder how many failures on deserialization of message headers (magic, command, length, checksum) we get.</p>",
   "post_number": 5,
   "post_type": 1,
-  "posts_count": 19,
+  "posts_count": 22,
   "updated_at": "2026-11-24T16:14:36.819Z",
   "reply_count": 1,
   "reply_to_post_number": null,

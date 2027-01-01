@@ -1,6 +1,6 @@
 # An observation on ports (58333 and 39388)
 
-naiyoma | 2026-11-30 15:56:30 UTC | #1
+naiyoma | 2026-12-07 04:54:28 UTC | #1
 
 Since around October, watching the  addresses my node receives, I've noticed a few distinct, non-standard ports that keep showing up.
 

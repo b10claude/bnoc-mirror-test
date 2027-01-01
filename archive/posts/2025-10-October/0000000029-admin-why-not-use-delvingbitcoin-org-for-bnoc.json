@@ -12,10 +12,10 @@
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 20,
+  "incoming_link_count": 21,
   "reads": 20,
   "readers_count": 19,
-  "score": 174.0,
+  "score": 184.0,
   "yours": false,
   "topic_id": 23,
   "topic_slug": "why-not-use-delvingbitcoin-org-for-bnoc",
@@ -72,6 +72,5 @@
   "can_accept_answer": false,
   "can_unaccept_answer": false,
   "accepted_answer": false,
-  "topic_accepted_answer": null,
-  "can_vote": false
+  "topic_accepted_answer": null
 }

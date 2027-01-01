@@ -1,6 +1,6 @@
-# Bip324-decryptor and a wireshark plugin for bitcoinv2
+# BIP324-decryptor and a wireshark plugin for bitcoinv2
 
-Razor | 2026-12-04 17:00:05 UTC | #1
+Razor | 2026-12-07 04:49:09 UTC | #1
 
 Over the past few months I've been working on an interceptor that monitors a bitcoin node and stores the decrypted BIP-324 packets. This is part of a bigger project in which I'm [analyzing the traffic shape of BIP-324](https://github.com/RazorBest/bip324-traffic-analysis) using real-world traffic data.
 

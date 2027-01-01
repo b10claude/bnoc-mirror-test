@@ -1,6 +1,6 @@
 # /Satoshi:31.0.0/ peers with no service flags and protocol 70015 pushed transactions, then stopped together on Oct 18
 
-benunskilled | 2026-10-20 12:18:49 UTC | #1
+benunskilled | 2026-12-07 04:57:13 UTC | #1
 
 My listening node (Core 31.1) got inbound connections from a small fleet announcing `/Satoshi:31.0.0/` that, as far as I can tell, isn't Bitcoin Core.
 

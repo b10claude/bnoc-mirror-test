@@ -12,10 +12,10 @@
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 43,
+  "incoming_link_count": 45,
   "reads": 15,
   "readers_count": 14,
-  "score": 213.0,
+  "score": 228.0,
   "yours": false,
   "topic_id": 147,
   "topic_slug": "f2pool-mines-two-blocks-at-height-956337",
@@ -61,6 +61,5 @@
   "can_accept_answer": false,
   "can_unaccept_answer": false,
   "accepted_answer": false,
-  "topic_accepted_answer": null,
-  "can_vote": false
+  "topic_accepted_answer": null
 }

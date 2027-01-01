@@ -1,9 +1,9 @@
 {
   "id": 234,
-  "title": "Bip324-decryptor and a wireshark plugin for bitcoinv2",
-  "fancy_title": "Bip324-decryptor and a wireshark plugin for bitcoinv2",
+  "title": "BIP324-decryptor and a wireshark plugin for bitcoinv2",
+  "fancy_title": "BIP324-decryptor and a wireshark plugin for bitcoinv2",
   "slug": "bip324-decryptor-and-a-wireshark-plugin-for-bitcoinv2",
-  "category_id": 6,
+  "category_id": 13,
   "tags": [
     {
       "id": 3,
@@ -16,8 +16,8 @@
   "last_posted_at": "2026-12-04T17:08:37.625Z",
   "posts_count": 3,
   "reply_count": 1,
-  "like_count": 2,
-  "views": 15,
+  "like_count": 3,
+  "views": 51,
   "participant_count": 2,
   "word_count": 455,
   "archetype": "regular",

@@ -7,15 +7,15 @@
   "cooked": "<p>With the release of Bitcoin Core v30.0 on 2025-10-10, the <code>-natpmp</code> has been enabled by default. The hope is that this will increase the number of reachable nodes in residential ISPs. The <a href=\"https://bitcoincore.org/en/releases/30.0/#updated-settings\">release notes</a> mention:</p>\n<blockquote>\n<p>The <code>-natpmp</code> option is now set to <code>1</code> by default. This means nodes with <code>-listen</code> enabled (the default) but running behind a firewall, such as a local network router, will be reachable if the firewall/router supports any of the <code>PCP</code> or <code>NAT-PMP</code> protocols. (<a href=\"https://github.com/bitcoin/bitcoin/pull/33004\">#33004</a>)</p>\n</blockquote>",
   "post_number": 1,
   "post_type": 1,
-  "posts_count": 10,
+  "posts_count": 12,
   "updated_at": "2026-04-28T15:50:55.839Z",
   "reply_count": 1,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 113,
-  "reads": 24,
-  "readers_count": 23,
-  "score": 569.8,
+  "incoming_link_count": 115,
+  "reads": 25,
+  "readers_count": 24,
+  "score": 585.0,
   "yours": false,
   "topic_id": 122,
   "topic_slug": "did-the-number-of-reachable-nodes-in-residential-isps-increase-since-bitcoin-core-v30-0",
@@ -61,6 +61,5 @@
   "can_accept_answer": false,
   "can_unaccept_answer": false,
   "accepted_answer": false,
-  "topic_accepted_answer": null,
-  "can_vote": false
+  "topic_accepted_answer": null
 }

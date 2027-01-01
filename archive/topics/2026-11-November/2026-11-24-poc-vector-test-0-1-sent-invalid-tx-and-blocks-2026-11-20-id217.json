@@ -3,7 +3,7 @@
   "title": "/poc-vector-test:0.1/ sent invalid tx and blocks (2026-11-20)",
   "fancy_title": "/poc-vector-test:0.1/ sent invalid tx and blocks (2026-11-20)",
   "slug": "poc-vector-test-0-1-sent-invalid-tx-and-blocks-2026-11-20",
-  "category_id": 6,
+  "category_id": 14,
   "tags": [
     {
       "id": 3,
@@ -17,7 +17,7 @@
   "posts_count": 1,
   "reply_count": 1,
   "like_count": 1,
-  "views": 40,
+  "views": 62,
   "participant_count": 1,
   "word_count": 185,
   "archetype": "regular",

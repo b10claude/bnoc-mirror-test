@@ -1,6 +1,6 @@
 # MARAPool mines two blocks at height 960761
 
-b10c | 2026-08-03 08:46:11 UTC | #1
+b10c | 2026-12-07 04:59:39 UTC | #1
 
 ![image|690x277](upload://pbUP6M8Mb9Y1PFiFVkdXz2QKze6.png)
 

@@ -1,6 +1,6 @@
 # Gossip Observer: New project to monitor the Lightning P2P network
 
-jonhbit | 2025-11-21 10:41:56 UTC | #1
+jonhbit | 2026-12-07 05:00:24 UTC | #1
 
 For the past few months (since plebfi miami), I've been working on a project to monitor the Lightning gossip network by collecting gossip messages from numerous nodes. The repo with the code used, the raw data collected before lightning++, and the slides from my talk is here:
 

@@ -1,6 +1,6 @@
 # /btcwire:0.5.0/hemi-soak:1.0/ annoucing its address on many ports (82.221.101.217)
 
-stratospher | 2026-09-03 20:32:44 UTC | #1
+stratospher | 2026-12-07 04:57:35 UTC | #1
 
 I found it hard to believe the number of IP addresses received including duplicates rose to 460,241 addresses on 31 august in a node I was looking at.
 

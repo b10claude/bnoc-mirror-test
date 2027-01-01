@@ -13,9 +13,9 @@
   "reply_to_post_number": null,
   "quote_count": 0,
   "incoming_link_count": 0,
-  "reads": 10,
-  "readers_count": 9,
-  "score": 2.0,
+  "reads": 15,
+  "readers_count": 14,
+  "score": 33.0,
   "yours": false,
   "topic_id": 229,
   "topic_slug": "an-observation-on-ports-58333-and-39388",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "maybe we should improve the documentation around these options. I've been wanting to compile a list on \"how not to write bitcoin.conf\".\n\nthere seems to be some not-obvious-to-users interactions in our codebase when certain bitcoin.conf flags are set and what self advertisements are sent out.\n\nin addition to what is specified in the help text - the port specified using options like `-port` and `-bind` are also used when sending out our ip address so that peers can find us (self advertisement) unless `-externalip` with port is explicitly specified.\n\na listening node* (`listen=1` which is by default) wants peers to connect to it and so sends self advertisements (it's own ip address) in the p2p network so that other nodes hear about it and try to connect to it. during IBD/block relay connections we don't send out our IP address but in other scenarios we try to send out our IP address.\n\nwhen it's time to send out our IP address, we need to decide which IP address to send. this can come from:\n- `-externalip` where we specify the exact IP address and port.\n- onion/I2P address which bitcoind knows\n-  node trying to figure out what IP address to use for self advertisement since`-discover=1` by default. the naming is confusing because the option actually means whether the node can \"discover\" it's own public IP address by itself! the discovered address can be from its:\n    - own network interface by asking the OS\n    - `-bind`\n    - router via a NAT-PMP/PCP port mapping\n    - via its peers who each tell the node \"this is the IP I see you as\"\n\nso setting `discover=0` actually means the node would still try to send out it's own ip address (what it was told via` -externalip` or onion/i2p address which bitcoind knows) but it's not going to try to \"discover\" it by itself. If it doesn't have anything, it advertises nothing.\n\nso I think for all practical purposes - this would work for the docker container use case discussed above since I don't expect  network interface, bind, router to report correct IP address.\n\nif they want inbound connections they would need to use `-externalip` with correct public port.\n\n*here listening node means any node unless they set `-listen=0`. they could be reachable or even unreachable. bitcoind doesn't know.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 2
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "maybe we should improve the documentation around these options. I\u2019ve been wanting to compile a list on \u201chow not to write bitcoin.conf\u201d. \nthere seems to be some not-obvious-to-users interactions in our codebase when certain bitcoin.conf flags are set and what self advertisements are sent out. \nin add&hellip;",
   "truncated": true,
   "post_url": "/t/an-observation-on-ports-58333-and-39388/229/7",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "heart",
+      "type": "emoji",
+      "count": 2
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

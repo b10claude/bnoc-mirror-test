@@ -12,10 +12,10 @@
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 15,
+  "incoming_link_count": 17,
   "reads": 18,
   "readers_count": 17,
-  "score": 168.6,
+  "score": 178.6,
   "yours": false,
   "topic_id": 131,
   "topic_slug": "temporary-increase-in-number-of-tor-addresses",
@@ -72,6 +72,5 @@
   "can_accept_answer": false,
   "can_unaccept_answer": false,
   "accepted_answer": false,
-  "topic_accepted_answer": null,
-  "can_vote": false
+  "topic_accepted_answer": null
 }

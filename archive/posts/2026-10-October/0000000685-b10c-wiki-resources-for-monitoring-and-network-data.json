@@ -7,15 +7,15 @@
   "cooked": "<p><a href=\"https://gist.github.com/m4ycon/faa8b141a501c2c5c6cc3c4e5310da3d\" class=\"inline-onebox\">Bitcoin datasource links \u00b7 GitHub</a> by <a class=\"mention\" href=\"/u/m4ycon\">@m4ycon</a> has a bunch of links that could be added here (feel free to move them here if you want, Maycon)</p>",
   "post_number": 8,
   "post_type": 1,
-  "posts_count": 5,
+  "posts_count": 6,
   "updated_at": "2026-10-09T15:13:39.753Z",
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
   "incoming_link_count": 0,
-  "reads": 13,
-  "readers_count": 12,
-  "score": 17.6,
+  "reads": 17,
+  "readers_count": 16,
+  "score": 33.4,
   "yours": false,
   "topic_id": 37,
   "topic_slug": "wiki-resources-for-monitoring-and-network-data",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 1
+      "count": 2
     }
   ],
   "moderator": true,
@@ -63,11 +63,11 @@
     {
       "id": "heart",
       "type": "emoji",
-      "count": 1
+      "count": 2
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 1,
+  "reaction_users_count": 2,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,

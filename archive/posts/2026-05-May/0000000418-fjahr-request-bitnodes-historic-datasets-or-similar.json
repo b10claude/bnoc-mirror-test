@@ -12,10 +12,10 @@
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 28,
+  "incoming_link_count": 29,
   "reads": 22,
   "readers_count": 21,
-  "score": 189.2,
+  "score": 194.4,
   "yours": false,
   "topic_id": 126,
   "topic_slug": "request-bitnodes-historic-datasets-or-similar",
@@ -72,6 +72,5 @@
   "can_accept_answer": false,
   "can_unaccept_answer": false,
   "accepted_answer": false,
-  "topic_accepted_answer": null,
-  "can_vote": false
+  "topic_accepted_answer": null
 }

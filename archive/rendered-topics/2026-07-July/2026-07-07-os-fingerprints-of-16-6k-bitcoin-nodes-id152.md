@@ -1,6 +1,6 @@
 # OS fingerprints of ~16.6k Bitcoin nodes
 
-ViniciusCestarii | 2026-07-10 07:32:30 UTC | #1
+ViniciusCestarii | 2026-12-07 04:55:10 UTC | #1
 
 I scanned publicly reachable Bitcoin nodes with `nmap -O` and aggregated the detected operating system as Linux, Windows, BSD, macOS, Other/Device, or Unknown.
 
